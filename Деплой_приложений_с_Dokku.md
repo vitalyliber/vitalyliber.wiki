@@ -5,16 +5,27 @@
 # Уроки
 
 [Как Dokku экономит деньги?](kak-dokku-ekonomit-dengi)
+
 [Как устроен Dokku](kak-ustroen-dokku)
+
 [Что такое Docker и в чем его польза](chto-takoe-docker-i-v-chem-ego-polza)
+
 [Установка Dokku на Virtual Private Server](ustanovka-dokku-na-virtual-private-server)
+
 [Конфигурация и Deploy Ruby on Rails приложения](konfiguracziya-i-deploy-ruby-on-rails-prilozheniya)
+
 [Конфигурация и Deploy background worker ](konfiguracziya-i-deploy-background-worker)
+
 [Частые операции](chastye-operaczii)
+
 [Deploy статических сайтов](deploy-staticheskih-sajtov)
+
 [Deploy c помощью GitHub](deploy-c-pomoshhyu-git-hub)
+
 [Авто backup базы данных Dokku](avto-backup-bazy-dannyh-dokku)
+
 [Масштабирование сервера с Dokku](masshtabirovanie-servera-s-dokku)
+
 [Zero downtime deploy](zero-downtime-deploy)
 
 # О курсе
