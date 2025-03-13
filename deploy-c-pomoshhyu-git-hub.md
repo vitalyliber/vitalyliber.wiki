@@ -1,3 +1,5 @@
+# Deploy c помощью GitHub
+
 Если вы храните свои проекты на GitHub, то можете воспользоваться GitHub Actions для автоматизации процесса деплоя приложений. Если добавить в проект Dokku GitHub Action, то на каждый commit будет запускаться деплой приложения. В этом уроке мы рассмотрим как это организовать.
 
 <img src="https://github.com/user-attachments/assets/668ac70c-5464-42a5-a4cb-697c4eba9405" height="400" />
