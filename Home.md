@@ -1,1 +1,1 @@
-[Деплой приложений с Dokku](dokku_course_details)
+[Деплой приложений с Dokku](Деплой приложений с Dokku)
